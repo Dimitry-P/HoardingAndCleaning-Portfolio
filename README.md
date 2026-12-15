@@ -21,3 +21,26 @@ Implemented a vertical movement component for a Unity `CharacterController`.
 ## Project Status
 
 This repository is a curated portfolio showcase of selected work, not a complete copy of the original game project.
+
+### Cart Setup and Animation
+
+Worked on configuring and refining the cart-related gameplay assets in Unity.
+
+**Animation Clips**
+- Adjusted the `GarbageCart_Open` animation.
+- Adjusted the `GarbageCart_Close` animation, including animation keyframe timing and curve tangent settings.
+- Adjusted the `GarbageCart_Get` animation.
+- Worked with Unity Animation Clips and serialized animation data.
+
+**Prefab Configuration**
+- Worked with the `Cart` gameplay prefab.
+- Adjusted the visual cart prefab and its presentation.
+- Refined cart lid and shadow settings.
+
+**Movement and Gameplay Verification**
+- Adjusted cart movement speed for smoother delivery movement.
+- Inspected the cart delivery workflow and its configured path.
+- Verified cart spawning, movement along the configured path, and destruction after reaching its destination.
+- Investigated the relationship between the delivery cart prefab and the separate `Carry0` scene object.
+
+**Technologies and Tools:** Unity, C#, Prefabs, Animation Clips, Inspector, Git.
